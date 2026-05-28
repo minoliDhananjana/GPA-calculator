@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GPA Calculation System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1><span style='font-size: 50px;'>&#127891; GPA Calculation System</span></h1>
+        <p class="subtitle">
+            Select your degree and semester to calculate GPA
+        </p>
+
+        <div class="selection">
+            <select id="degree">
+                <option value="">Select Degree Program</option>
+                <option value="BIT">BIT</option>
+                <option value="IT">BSc IT</option>
+                <option value="SE">BSc SE</option>
+            </select>
+
+            <select id="semester">
+                <option value="">Select Semester</option>
+                <option value="sem1">Semester 01</option>
+                <option value="sem2">Semester 02</option>
+                <option value="sem3">Semester 03</option>
+                <option value="sem4">Semester 04</option>
+                <option value="sem5">Semester 05</option>
+                <option value="sem6">Semester 06</option>
+                <option value="sem7">Semester 07</option>
+                <option value="sem8">Semester 08</option>
+
+            </select>
+        </div>
+
+        <div id="moduleSection"></div>
+
+        <div style="text-align:center;">
+            <button id="calculateBtn">Calculate GPA</button>
+        </div>
+
+        <div class="results">
+            <div class="card">
+                <h3>Semester GPA</h3>
+                <div id="semesterGPA" class="gpa-value">0.00</div>
+            </div>
+
+            <div class="card">
+                <h3>Overall GPA</h3>
+                <div id="overallGPA" class="gpa-value">0.00</div>
+            </div>
+        </div>
+            <div class="cd" style="margin-top: 20px;">
+                <h3>Degree Class</h3>
+                <div id="DegreeClass" class="gpaValue">-</div>
+        </div>
+</div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
